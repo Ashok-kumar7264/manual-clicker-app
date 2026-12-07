@@ -34,7 +34,7 @@ header{border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px}
 .brand{font-weight:600;font-size:19px;text-decoration:none;display:flex;align-items:center;gap:10px}
 .brand svg{width:26px;height:26px}
-nav{display:flex;align-items:center;gap:28px}
+nav{display:flex;align-items:center;gap:24px}
 nav a.link{color:var(--muted);text-decoration:none;font-size:15px}
 nav a.link:hover{color:var(--text)}
 
@@ -86,11 +86,13 @@ details p{margin:0 0 18px;color:var(--muted);max-width:42em}
 .cta h2{margin:0 0 6px}
 .cta p{margin:0;color:var(--muted)}
 
-footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:15px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-footer a{margin-left:20px;text-decoration:none}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:20px}
+.footer-info{display:flex;flex-direction:column;gap:4px;font-size:14px}
+.footer-info strong{color:var(--text);font-weight:500}
+.footer-links{display:flex;flex-wrap:wrap;gap:18px}
+footer a{text-decoration:none}
 footer a:hover{color:var(--text)}
-footer span:last-child{display:flex;flex-wrap:wrap;gap:18px} footer a{margin-left:0}
 
 @media (max-width:900px){
   .hero{padding:48px 0 56px}
@@ -101,11 +103,11 @@ footer span:last-child{display:flex;flex-wrap:wrap;gap:18px} footer a{margin-lef
 @media (max-width:640px){
   body{font-size:16px}
   nav a.link{display:none}
+  nav a.link.mobile-keep{display:inline-block}
   section{padding:52px 0}
   .row{grid-template-columns:1fr;gap:4px}
   .steps{grid-template-columns:1fr}
   .actions .btn{flex:1 1 100%;text-align:center}
-  footer a{margin:0 16px 0 0}
 }
 </style>
 </head>
@@ -114,7 +116,7 @@ footer span:last-child{display:flex;flex-wrap:wrap;gap:18px} footer a{margin-lef
 
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Manual Clicker home">
+    <a class="brand" href="index.html" aria-label="Manual Clicker home">
       <svg viewBox="0 0 26 26" aria-hidden="true" fill="none" stroke="#43B581" stroke-width="2" stroke-linecap="round"><circle cx="13" cy="13" r="8"/><circle cx="13" cy="13" r="1.5" fill="#43B581"/><path d="M13 1v5M13 20v5M1 13h5M20 13h5"/></svg>
       Manual Clicker
     </a>
@@ -124,6 +126,7 @@ footer span:last-child{display:flex;flex-wrap:wrap;gap:18px} footer a{margin-lef
       <a class="link" href="#permission">Permission</a>
       <a class="link" href="#faq">FAQ</a>
       <a class="link" href="privacy.html">Privacy</a>
+      <a class="link mobile-keep" href="contact.html">Contact Us</a>
       <a class="btn sm" href="https://drive.google.com/file/d/1QWuKZwQuUgeLBZbi0oE79OF64tcCc8Vk/view?usp=drivesdk">Download</a>
     </nav>
   </div>
@@ -138,6 +141,7 @@ footer span:last-child{display:flex;flex-wrap:wrap;gap:18px} footer a{margin-lef
         <div class="actions">
           <a class="btn" href="https://drive.google.com/file/d/1QWuKZwQuUgeLBZbi0oE79OF64tcCc8Vk/view?usp=drivesdk">Download for Android</a>
           <a class="btn ghost" href="#how">See how it works</a>
+          <a class="btn ghost" href="contact.html">Contact Us</a>
         </div>
         <p class="note">Android only. Needs the Accessibility permission, explained below.</p>
       </div>
@@ -248,13 +252,16 @@ footer span:last-child{display:flex;flex-wrap:wrap;gap:18px} footer a{margin-lef
 
 <footer>
   <div class="wrap">
-    <span>&copy; <span id="year">2026</span> Manual Clicker</span>
-    <span>
+    <div class="footer-info">
+      <span>&copy; <span id="year">2026</span> Manual Clicker &mdash; Operated by <strong>ASHOK KUMAR PANDA</strong></span>
+      <span>Email: <a href="mailto:kumarashokp7264@gmail.com">kumarashokp7264@gmail.com</a> &bull; Phone / WhatsApp: <a href="tel:+918144068690">+91 8144068690</a></span>
+    </div>
+    <div class="footer-links">
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms &amp; Conditions</a>
       <a href="refund.html">Refund &amp; Cancellation</a>
       <a href="contact.html">Contact Us</a>
-    </span>
+    </div>
   </div>
 </footer>
 
